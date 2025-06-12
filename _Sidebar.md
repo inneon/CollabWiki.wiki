@@ -2,6 +2,7 @@ CollabWiki
 
 * [[Product]]
   * [[Core domains]]
+  * [[Ubiquitous language]]
 * [[Engineering]]
   * [[Test driven design]]
   * [[SOLID]]
