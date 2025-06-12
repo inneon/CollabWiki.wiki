@@ -1,0 +1,1 @@
+Ubiquitous language will be defined and refined as the project evolves.
