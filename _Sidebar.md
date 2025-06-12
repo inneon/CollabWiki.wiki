@@ -7,6 +7,5 @@ CollabWiki
   * [[SOLID]]
   * [[DDD]]
   * [[Ports and adaptors]]
-  * [[Behavioural and integration testing]]
-  * [[CQS]]
+  * [[CQRS]]
   * [[Observability]]
