@@ -1,5 +1,7 @@
 Here are the best engineering practices that we use. Specific topics are covered in specific sub-pages, but here is some general good advice:
- 
+
+# General practices
+
 * TDD. All changes must be accompanied by the appropriate level of testing. Follow the principles of the test pyramid and favour unit tests and API tests over E2E tests
   * TDD encourages good and simple design
   * TDD gives us confidence to refactor and improve code
@@ -21,3 +23,14 @@ Here are the best engineering practices that we use. Specific topics are covered
   * Feature flags should be reversible. If it isn’t it's either a “release” flag or most likely a bad decision. Release flags should be used sparingly and approved by a tech lead or staff engineer.
 * Do something to make the code better every day. 
   * Refactoring code is not optional - make the code more readable, maintainable, extensible, etc with each commit
+
+# Specific practices
+
+See specific engineering practices on each sub page
+
+* [[Test driven design]]
+* [[SOLID]]
+* [[DDD]]
+* [[Ports and adaptors]]
+* [[CQRS]]
+* [[Observability]]
