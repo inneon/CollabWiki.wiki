@@ -2,6 +2,12 @@
 ## 📌 Summary
 CollabWiki is a collaborative knowledge management platform that supports rich media, real-time editing, and flexible privacy. It serves individuals and small teams who want a blend of personal note-taking and shared documentation — with the structure of a wiki and the immediacy of live collaboration.
 
+## Sub pages
+
+See more details on 
+* [[Core domains]]
+* [[Ubiquitous language]]
+
 ## 🎯 Product Goals
 * Provide a seamless editing experience for both solo and collaborative workflows
 * Support structured, linkable content with optional media
